@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+node_modules/
+data/
+*.sqlite*
+*.db*
+*.key
+*.pem
+*.crt
+*.p12
+secrets/
+coverage/
+*.log
+.DS_Store
+compose.override.yaml
+.private/
